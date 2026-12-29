@@ -45,8 +45,25 @@ body.ep{background:#1b1b22}
 .bar a{padding:10px 10px;font-size:15px;font-weight:600;color:#fff;flex:none}
 .bar a.off{opacity:.3;pointer-events:none}
 .bar .ttl{flex:1;min-width:0;text-align:center;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-main.strip{max-width:800px;margin:0 auto;background:#fff;font-size:0}
-main.strip img{width:100%;height:auto;display:block}
+main.strip{position:relative;max-width:800px;margin:0 auto;background:#fff;font-size:0;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+main.strip img{width:100%;height:auto;display:block;-webkit-user-drag:none;pointer-events:none}
+main.strip .shield{position:absolute;inset:0;z-index:1}
+#social{margin-top:22px;text-align:left}
+#social .sn{display:flex;gap:12px;align-items:center;justify-content:center}
+#social .like{font:inherit;font-size:17px;font-weight:700;border:1px solid var(--line);background:var(--card);color:#d6455d;border-radius:999px;padding:10px 22px;cursor:pointer}
+#social .like.on{background:#d6455d;color:#fff;border-color:#d6455d}
+#social .views{color:var(--soft);font-size:14px}
+#social .cmts h3{margin:26px 0 8px;font-size:17px;color:var(--navy)}
+#social form{display:grid;gap:8px}
+#social input,#social textarea{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;width:100%}
+#social form button{font:inherit;font-weight:700;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:11px}
+#social .hp{position:absolute;left:-9999px;width:1px;height:1px}
+#social .hint{margin:0;font-size:12.5px;color:var(--soft)}
+#social ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+#social li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14.5px}
+#social li span{color:var(--soft);font-size:12.5px}#social li p{margin:4px 0 0;white-space:pre-wrap}
+ol.eps .sc{color:var(--soft)}
+#total{margin:10px 0 0;color:#cfd6f3;font-size:13.5px}
 .end{max-width:800px;margin:0 auto;background:var(--paper);padding:26px 16px 44px;text-align:center}
 .end .next{display:block;background:var(--navy);color:#fff;border-radius:16px;padding:18px 16px;font-size:14px}
 .end .next b{display:block;font-size:20px;margin-top:2px}
